@@ -43,10 +43,10 @@ Xtt2TableFragment
 
 ```java
     // export current state of XttModel from fragment
-    XttModel getXttModel()
+    public XttModel getXttModel()
 
     // import XttModel to use inside of fragment
-    void setXttModel(XttModel)
+    public void setXttModel(XttModel)
 
     // selects table stored at this index as current table and fires redrawing of fragment
     public void selectTable(int index);
@@ -72,8 +72,8 @@ CardClickListener
 This class posses reference to currently clicked rule (```mRule```) and the table (```mTable```) it belongs to.
 
 ```java
-// this method is called whenever you tap (click) on a rule
-onSingleTapUp(MotionEvent)
+    // this method is called whenever you tap (click) on a rule
+    public void onSingleTapUp(MotionEvent)
 ```
 
 Have fun! :)
