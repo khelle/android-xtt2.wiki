@@ -26,4 +26,54 @@ Library contains Xtt2Table module which role is to view Xtt2 rules in human read
         table.setXTTModel(model);
 ```
 
+# Features
+  - import/export of Heartdroid Xtt2Model
+  - view of xtt2 model in humanreadable for
+    - tables
+    - rules
+    - conditions
+    - actions
+  - navigation between tables by attributes
+  - rules modification of
+    - conditions values
+
+# Important methods
+
+Xtt2TableFragment
+
+```java
+    // export current state of XttModel from fragment
+    XttModel getXttModel()
+
+    // import XttModel to use inside of fragment
+    void setXttModel(XttModel)
+
+    // selects table stored at this index as current table and fires redrawing of fragment
+    public void selectTable(int index);
+
+    // select table stored at this index as current table
+    public void setSelectedTable(int index);
+
+    // get index of current selected table
+    public int getSelectedTable();
+
+    // show/hide links panel
+    public void toggleLinksPanel(final View view);
+
+    // show links panel
+    public void showLinksPanel(final View view);
+
+    // hide links panel
+    public void hideLinksPanel(final View view);
+```
+
+CardClickListener
+
+This class posses reference to currently clicked rule (```mRule```) and the table (```mTable```) it belongs to.
+
+```java
+// this method is called whenever you tap (click) on a rule
+onSingleTapUp(MotionEvent)
+```
+
 Have fun! :)
